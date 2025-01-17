@@ -20,19 +20,19 @@ As stated before, arithmetic instructions will do this too with its result.
 # arithmetic
 
 ## addition
-you add by doing `add <number1|number2> by <number1|number2>`. it spawns the result of `number1`+`number2`.
+you add by doing `add <number|number1> by <number|number2>`. it spawns the result of `number1`+`number2`.
 
 ## subtraction
-you subtract by doing `subtract <number1|number2> by <number1|number2>`. it spawns the result of `number1`-`number2`.
+you subtract by doing `subtract <number|number1> by <number|number2>`. it spawns the result of `number1`-`number2`.
 
 ## multiplication
-you multiply by doing `multiply <number1|number2> by <number1|number2>`. it spawns the result of `number1`*`number2`.
+you multiply by doing `multiply <number|number1> by <number|number2>`. it spawns the result of `number1`*`number2`.
 
 ## division 
-you divide by doing `divide <number1|number2> by <number1|number2>`. it spawns the result of `number1`/`number2`.
+you divide by doing `divide <number|number1> by <number|number2>`. it spawns the result of `number1`/`number2`.
 
 ## modulo
-you modulo by doing `modulo <number1|number2> by <number1|number2>`. it spawns the result of `number1`%`number2`.
+you modulo by doing `modulo <number|number1> by <number|number2>`. it spawns the result of `number1`%`number2`.
 
 here is an example of all of these instructions:
 
